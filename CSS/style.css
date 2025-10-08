@@ -49,3 +49,6 @@ time, mark, audio, video {
     box-sizing: border-box;
 }
 
+header{
+    background-color: #000000;
+}
