@@ -11,6 +11,9 @@ header {
     width: 68px;
     height: 64px;
 }
+input[type="checkbox"]:checked ~ nav {
+    display: block;
+}
 nav{
     display: none;
 }
