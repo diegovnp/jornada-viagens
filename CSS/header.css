@@ -1,10 +1,16 @@
 header {
   background-color: var(--background-tertiary-color);
-  width: 100%;
-  height: 138px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 38px 48px;
+  align-items: center;
 }
 .logo-fav{
     display: inline-block;
     width: 68px;
     height: 64px;
+}
+nav{
+    display: none;
 }
