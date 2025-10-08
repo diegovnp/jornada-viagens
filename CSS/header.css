@@ -5,15 +5,32 @@ header {
   justify-content: space-between;
   padding: 38px 48px;
   align-items: center;
+  position: relative;
 }
-.logo-fav{
-    display: inline-block;
-    width: 68px;
-    height: 64px;
+.logo-fav {
+  display: inline-block;
+  width: 68px;
+  height: 64px;
 }
 input[type="checkbox"]:checked ~ nav {
-    display: block;
+  display: block;
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  width: 100%;
+  background-color: var(--background-tertiary-color);
+  transition: 1s;
 }
-nav{
-    display: none;
+nav {
+  display: none;
+}
+.list-links {
+  list-style: none;
+}
+.list-links li {
+  margin-bottom: 16px;
+}
+.list-links li a {
+  color: var(--text-secundary-color);
+  text-decoration: none;
 }
